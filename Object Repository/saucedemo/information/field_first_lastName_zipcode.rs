@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>field_first_lastName_zipcode</name>
+   <tag></tag>
+   <elementGuidId>e85680e5-4209-4bf5-a273-14dd98b3690b</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//input[@data-test=&quot;${field}&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//input[@data-test=&quot;${field}&quot;]</value>
+      <webElementGuid>cd7be7ce-2122-4c8a-a7bf-bfbbe7df1ebc</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

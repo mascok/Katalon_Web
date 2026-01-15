@@ -1,0 +1,11 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+login_all_scenarios,Chrome 143.0.0.0,,,22-12-2025 20:56:17,22-12-2025 20:56:35,18.222s,FAILED
+,,,,,,,
+Test Cases/scenario/login/login_positive,Chrome 143.0.0.0,,,22-12-2025 20:56:17,22-12-2025 20:56:24,6.945s,PASSED
+"callTestCase(findTestCase(""page/login_page""), [""user"":""standard_user"", ""pass"":""secret_sauce"", ""error_message"":""""], STOP_ON_FAILURE)",Chrome 143.0.0.0,,,22-12-2025 20:56:17,22-12-2025 20:56:24,6.859s,PASSED
+,,,,,,,
+Test Cases/scenario/login/login_negative_empty_username,Chrome 143.0.0.0,,,22-12-2025 20:56:24,22-12-2025 20:56:29,5.587s,FAILED
+"callTestCase(findTestCase(""page/login_page""), [""user"":"""", ""pass"":""secret_sauce"", ""error_message"":""Epic sadface: Username is requireds""], STOP_ON_FAILURE)",Chrome 143.0.0.0,,,22-12-2025 20:56:24,22-12-2025 20:56:29,5.556s,FAILED
+,,,,,,,
+Test Cases/scenario/login/login_negative_empty_password,Chrome 143.0.0.0,,,22-12-2025 20:56:29,22-12-2025 20:56:35,5.608s,PASSED
+"callTestCase(findTestCase(""page/login_page""), [""user"":""standard_user"", ""pass"":"""", ""error_message"":""Epic sadface: Password is required""], STOP_ON_FAILURE)",Chrome 143.0.0.0,,,22-12-2025 20:56:29,22-12-2025 20:56:35,5.584s,PASSED

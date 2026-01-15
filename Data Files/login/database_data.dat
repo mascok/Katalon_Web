@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<DataFileEntity>
+   <description></description>
+   <name>database_data</name>
+   <tag></tag>
+   <connectionProperties/>
+   <containsHeaders>true</containsHeaders>
+   <csvSeperator></csvSeperator>
+   <dataFileGUID>034c714e-0c36-45c0-8f98-8684ef4769d7</dataFileGUID>
+   <dataSourceUrl>jdbc:mysql://gondola.proxy.rlwy.net:54502/railway</dataSourceUrl>
+   <driver>DBData</driver>
+   <driverClassName></driverClassName>
+   <isInternalPath>false</isInternalPath>
+   <password>R2FRcUtKT0VDTktXTWV4V0VmeXd4UVVCcE5VaURkRWo=</password>
+   <query>select * from credentials</query>
+   <secureUserAccount>true</secureUserAccount>
+   <sheetName></sheetName>
+   <user>root</user>
+   <usingGlobalDBSetting>false</usingGlobalDBSetting>
+</DataFileEntity>

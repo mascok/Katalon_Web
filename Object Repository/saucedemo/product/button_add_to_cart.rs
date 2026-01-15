@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_add_to_cart</name>
+   <tag></tag>
+   <elementGuidId>19813789-4731-4499-93f2-de310fc07038</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//div[text()=&quot;${item}&quot;]//ancestor::div[1]//following-sibling::div//button</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//div[text()=&quot;${item}&quot;]//ancestor::div[1]//following-sibling::div//button</value>
+      <webElementGuid>2904d90a-2f6d-4d81-9081-bf3228b613f7</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

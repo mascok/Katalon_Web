@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>login_suite</name>
+   <tag></tag>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>0</numberOfRerun>
+   <pageLoadTimeout>30</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>false</rerunImmediately>
+   <testSuiteGuid>013d351c-5217-43f0-bc1b-fffe28d3577b</testSuiteGuid>
+   <testCaseLink>
+      <guid>e98ac579-5695-423f-8b60-5966330cd5e9</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/scenario/data_binding/login_scenario</testCaseId>
+      <testDataLink>
+         <combinationType>MANY</combinationType>
+         <id>44440d6e-d038-41ca-af25-ecfeb6a525a2</id>
+         <iterationEntity>
+            <iterationType>ALL</iterationType>
+            <value></value>
+         </iterationEntity>
+         <testDataId>Data Files/login/database_data</testDataId>
+      </testDataLink>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+      <variableLink>
+         <testDataLinkId>44440d6e-d038-41ca-af25-ecfeb6a525a2</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>username</value>
+         <variableId>f3c6cd0b-ab7e-4c98-a4ae-d96254a69bba</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>44440d6e-d038-41ca-af25-ecfeb6a525a2</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>password</value>
+         <variableId>8c81bdcf-7451-4b10-a3cf-a80000c57990</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>44440d6e-d038-41ca-af25-ecfeb6a525a2</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>error_message</value>
+         <variableId>e05f94db-f6c6-40a8-b1f7-cb0a7d85ba3a</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>44440d6e-d038-41ca-af25-ecfeb6a525a2</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>scenario</value>
+         <variableId>61e44c47-dbe6-47d6-9e03-902084f56f6f</variableId>
+      </variableLink>
+      <variableLink>
+         <testDataLinkId>44440d6e-d038-41ca-af25-ecfeb6a525a2</testDataLinkId>
+         <type>DATA_COLUMN</type>
+         <value>Test_Case_Id</value>
+         <variableId>12cef74e-418f-479f-9a22-7d81028f8469</variableId>
+      </variableLink>
+   </testCaseLink>
+</TestSuiteEntity>

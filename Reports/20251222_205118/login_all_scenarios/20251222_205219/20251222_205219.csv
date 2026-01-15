@@ -1,0 +1,5 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+login_all_scenarios,Chrome 143.0.0.0,,,22-12-2025 20:52:23,22-12-2025 20:52:30,7.126s,FAILED
+,,,,,,,
+Test Cases/scenario/login/login_negative_empty_username,Chrome 143.0.0.0,,,22-12-2025 20:52:23,22-12-2025 20:52:30,7.026s,FAILED
+"callTestCase(findTestCase(""page/login_page""), [""user"":"""", ""pass"":""secret_sauce"", ""error_message"":""Epic sadface: Username is requireds""], STOP_ON_FAILURE)",Chrome 143.0.0.0,,,22-12-2025 20:52:23,22-12-2025 20:52:30,6.924s,FAILED

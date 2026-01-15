@@ -1,0 +1,20 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+login_binding_scenario,Chrome 143.0.0.0,,,23-12-2025 12:08:25,23-12-2025 12:10:22,1m - 57.762s,PASSED
+,,,,,,,
+Test Cases/scenario/login/login_scenario_data_binding,Chrome 143.0.0.0,,,23-12-2025 12:08:25,23-12-2025 12:08:31,6.168s,PASSED
+"callTestCase(findTestCase(""page/login_page""), [""user"":username, ""pass"":password, ""error_message"":error_message], STOP_ON_FAILURE)",Chrome 143.0.0.0,,,23-12-2025 12:08:25,23-12-2025 12:08:31,6.056s,PASSED
+,,,,,,,
+Test Cases/scenario/login/login_scenario_data_binding,Chrome 143.0.0.0,,,23-12-2025 12:08:31,23-12-2025 12:08:35,4.545s,PASSED
+"callTestCase(findTestCase(""page/login_page""), [""user"":username, ""pass"":password, ""error_message"":error_message], STOP_ON_FAILURE)",Chrome 143.0.0.0,,,23-12-2025 12:08:31,23-12-2025 12:08:35,4.540s,PASSED
+,,,,,,,
+Test Cases/scenario/login/login_scenario_data_binding,Chrome 143.0.0.0,,,23-12-2025 12:08:35,23-12-2025 12:08:40,4.297s,PASSED
+"callTestCase(findTestCase(""page/login_page""), [""user"":username, ""pass"":password, ""error_message"":error_message], STOP_ON_FAILURE)",Chrome 143.0.0.0,,,23-12-2025 12:08:35,23-12-2025 12:08:40,4.288s,PASSED
+,,,,,,,
+Test Cases/scenario/login/login_scenario_data_binding,Chrome 143.0.0.0,,,23-12-2025 12:08:40,23-12-2025 12:09:14,34.023s,PASSED
+"callTestCase(findTestCase(""page/login_page""), [""user"":username, ""pass"":password, ""error_message"":error_message], STOP_ON_FAILURE)",Chrome 143.0.0.0,,,23-12-2025 12:08:40,23-12-2025 12:09:14,34.017s,PASSED
+,,,,,,,
+Test Cases/scenario/login/login_scenario_data_binding,Chrome 143.0.0.0,,,23-12-2025 12:09:14,23-12-2025 12:09:48,34.066s,PASSED
+"callTestCase(findTestCase(""page/login_page""), [""user"":username, ""pass"":password, ""error_message"":error_message], STOP_ON_FAILURE)",Chrome 143.0.0.0,,,23-12-2025 12:09:14,23-12-2025 12:09:48,34.055s,PASSED
+,,,,,,,
+Test Cases/scenario/login/login_scenario_data_binding,Chrome 143.0.0.0,,,23-12-2025 12:09:48,23-12-2025 12:10:22,34.482s,PASSED
+"callTestCase(findTestCase(""page/login_page""), [""user"":username, ""pass"":password, ""error_message"":error_message], STOP_ON_FAILURE)",Chrome 143.0.0.0,,,23-12-2025 12:09:48,23-12-2025 12:10:22,34.475s,PASSED

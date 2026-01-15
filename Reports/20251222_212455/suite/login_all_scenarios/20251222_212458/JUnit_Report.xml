@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="login_all_scenarios" time="43.145" tests="3" failures="0" errors="0">
+   <testsuite name="login_all_scenarios" tests="3" failures="0" errors="0" time="43.145" skipped="0" timestamp="22-12-2025T21:25:09" hostname="candraoktavianto - 192.168.1.11" id="Test Suites/suite/login_all_scenarios">
+      <properties>
+         <property name="deviceName" value=""/>
+         <property name="devicePlatform"/>
+         <property name="logFolder" value="/Users/candraoktavianto/Katalon Studio/Training_Katalon/Reports/20251222_212455/suite/login_all_scenarios/20251222_212458"/>
+         <property name="logFiles" value="/Users/candraoktavianto/Katalon Studio/Training_Katalon/Reports/20251222_212455/suite/login_all_scenarios/20251222_212458/execution0.log"/>
+         <property name="attachments" value=""/>
+         <property name="hostName" value="candraoktavianto - 192.168.1.11"/>
+         <property name="os" value="Mac OS X 64bit"/>
+         <property name="katalonVersion" value="10.0.0.223"/>
+         <property name="browser" value="Chrome 143.0.0.0"/>
+         <property name="hostAddress" value="192.168.1.11"/>
+         <property name="sessionId" value="f98771747d971d1d9d54fc3466ddf418"/>
+         <property name="seleniumVersion" value="4.22.0"/>
+         <property name="proxyInformation" value="ProxyInformation { proxyOption=NO_PROXY, proxyServerType=HTTP, username=, password=********, proxyServerAddress=, proxyServerPort=0, executionList=&quot;&quot;, isApplyToDesiredCapabilities=true }"/>
+         <property name="platform" value="Mac OS X"/>
+      </properties>
+      <testcase name="Test Cases/scenario/login/login_positive" time="6.442" classname="Test Cases/scenario/login/login_positive" status="PASSED">
+         <system-out><![CDATA[22-12-2025T21:25:09 - [TEST_CASE][PASSED] - Test Cases/scenario/login/login_positive: Test Cases/scenario/login/login_positive
+
+22-12-2025T21:25:10 - [TEST_STEP][PASSED] - callTestCase(findTestCase("page/login_page"), ["user":"standard_user", "pass":"secret_sauce", "error_message":""], STOP_ON_FAILURE): Call Test Case 'Test Cases/page/login_page' successfully
+
+22-12-2025T21:25:10 - [TEST_CASE][PASSED] - Test Cases/page/login_page: Test Cases/page/login_page
+
+22-12-2025T21:25:10 - [TEST_STEP][PASSED] - openBrowser("saucedemo.com"): Browser is opened with url: 'saucedemo.com'
+
+22-12-2025T21:25:10 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+22-12-2025T21:25:10 - [MESSAGE][INFO] - User set preference: ['prefs', '{credentials_enable_service=false, profile.password_manager_enabled=false, profile.password_manager_leak_detection=false}']
+
+22-12-2025T21:25:10 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+22-12-2025T21:25:12 - [MESSAGE][PASSED] - Browser is opened with url: 'saucedemo.com'
+
+22-12-2025T21:25:12 - [TEST_STEP][PASSED] - setText(findTestObject("saucedemo/login/field_username_password", ["field":"username"]), user): Text 'standard_user' is set on object 'Object Repository/saucedemo/login/field_username_password'
+
+22-12-2025T21:25:15 - [MESSAGE][PASSED] - Text 'standard_user' is set on object 'Object Repository/saucedemo/login/field_username_password'
+
+22-12-2025T21:25:15 - [TEST_STEP][PASSED] - setText(findTestObject("saucedemo/login/field_username_password", ["field":"password"]), pass): Text 'secret_sauce' is set on object 'Object Repository/saucedemo/login/field_username_password'
+
+22-12-2025T21:25:15 - [MESSAGE][PASSED] - Text 'secret_sauce' is set on object 'Object Repository/saucedemo/login/field_username_password'
+
+22-12-2025T21:25:15 - [TEST_STEP][PASSED] - click(findTestObject("saucedemo/login/button_login")): Object: 'Object Repository/saucedemo/login/button_login' is clicked on
+
+22-12-2025T21:25:15 - [MESSAGE][PASSED] - Object: 'Object Repository/saucedemo/login/button_login' is clicked on
+
+22-12-2025T21:25:15 - [TEST_STEP][PASSED] - if (error_message != ""): null
+
+22-12-2025T21:25:15 - [TEST_STEP][PASSED] - else: Object 'Object Repository/saucedemo/product/label_page' is visible
+
+22-12-2025T21:25:15 - [TEST_STEP][PASSED] - verifyElementVisible(findTestObject("Object Repository/saucedemo/product/label_page", ["name":"Products", "test":"title"])): Object 'Object Repository/saucedemo/product/label_page' is visible
+
+22-12-2025T21:25:16 - [MESSAGE][PASSED] - Object 'Object Repository/saucedemo/product/label_page' is visible
+
+22-12-2025T21:25:16 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/page/login_page' successfully]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/scenario/login/login_negative_empty_username" time="5.499" classname="Test Cases/scenario/login/login_negative_empty_username" status="PASSED">
+         <system-out><![CDATA[22-12-2025T21:25:16 - [TEST_CASE][PASSED] - Test Cases/scenario/login/login_negative_empty_username: Test Cases/scenario/login/login_negative_empty_username
+
+22-12-2025T21:25:16 - [TEST_STEP][PASSED] - callTestCase(findTestCase("page/login_page"), ["user":"", "pass":"secret_sauce", "error_message":"Epic sadface: Username is required"], STOP_ON_FAILURE): Call Test Case 'Test Cases/page/login_page' successfully
+
+22-12-2025T21:25:16 - [TEST_CASE][PASSED] - Test Cases/page/login_page: Test Cases/page/login_page
+
+22-12-2025T21:25:16 - [TEST_STEP][PASSED] - openBrowser("saucedemo.com"): Browser is opened with url: 'saucedemo.com'
+
+22-12-2025T21:25:16 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+22-12-2025T21:25:16 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+22-12-2025T21:25:16 - [MESSAGE][INFO] - User set preference: ['prefs', '{credentials_enable_service=false, profile.password_manager_enabled=false, profile.password_manager_leak_detection=false}']
+
+22-12-2025T21:25:16 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+22-12-2025T21:25:18 - [MESSAGE][PASSED] - Browser is opened with url: 'saucedemo.com'
+
+22-12-2025T21:25:18 - [TEST_STEP][PASSED] - setText(findTestObject("saucedemo/login/field_username_password", ["field":"username"]), user): Text '' is set on object 'Object Repository/saucedemo/login/field_username_password'
+
+22-12-2025T21:25:20 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/saucedemo/login/field_username_password'
+
+22-12-2025T21:25:20 - [TEST_STEP][PASSED] - setText(findTestObject("saucedemo/login/field_username_password", ["field":"password"]), pass): Text 'secret_sauce' is set on object 'Object Repository/saucedemo/login/field_username_password'
+
+22-12-2025T21:25:21 - [MESSAGE][PASSED] - Text 'secret_sauce' is set on object 'Object Repository/saucedemo/login/field_username_password'
+
+22-12-2025T21:25:21 - [TEST_STEP][PASSED] - click(findTestObject("saucedemo/login/button_login")): Object: 'Object Repository/saucedemo/login/button_login' is clicked on
+
+22-12-2025T21:25:21 - [MESSAGE][PASSED] - Object: 'Object Repository/saucedemo/login/button_login' is clicked on
+
+22-12-2025T21:25:21 - [TEST_STEP][PASSED] - if (error_message != ""): Actual text 'Epic sadface: Username is required' and expected text 'Epic sadface: Username is required' are matched 
+
+22-12-2025T21:25:21 - [TEST_STEP][PASSED] - getErrorText = getText(findTestObject("Object Repository/saucedemo/login/label_error_message")): Text of object 'Object Repository/saucedemo/login/label_error_message' is: 'Epic sadface: Username is required'
+
+22-12-2025T21:25:21 - [MESSAGE][PASSED] - Text of object 'Object Repository/saucedemo/login/label_error_message' is: 'Epic sadface: Username is required'
+
+22-12-2025T21:25:21 - [TEST_STEP][PASSED] - verifyMatch(getErrorText, error_message, false): Actual text 'Epic sadface: Username is required' and expected text 'Epic sadface: Username is required' are matched 
+
+22-12-2025T21:25:21 - [MESSAGE][PASSED] - Actual text 'Epic sadface: Username is required' and expected text 'Epic sadface: Username is required' are matched 
+
+22-12-2025T21:25:21 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/page/login_page' successfully]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <testcase name="Test Cases/scenario/login/login_negative_empty_password" time="31.1" classname="Test Cases/scenario/login/login_negative_empty_password" status="PASSED">
+         <system-out><![CDATA[22-12-2025T21:25:21 - [TEST_CASE][PASSED] - Test Cases/scenario/login/login_negative_empty_password: Test Cases/scenario/login/login_negative_empty_password
+
+22-12-2025T21:25:21 - [TEST_STEP][PASSED] - callTestCase(findTestCase("page/login_page"), ["user":"standard_user", "pass":"", "error_message":"Epic sadface: Password is required"], STOP_ON_FAILURE): Call Test Case 'Test Cases/page/login_page' successfully
+
+22-12-2025T21:25:21 - [TEST_CASE][PASSED] - Test Cases/page/login_page: Test Cases/page/login_page
+
+22-12-2025T21:25:21 - [TEST_STEP][PASSED] - openBrowser("saucedemo.com"): Browser is opened with url: 'saucedemo.com'
+
+22-12-2025T21:25:21 - [MESSAGE][WARNING] - A browser is already opened. Closing browser and opening a new one
+
+22-12-2025T21:25:22 - [MESSAGE][INFO] - Starting 'Chrome' driver
+
+22-12-2025T21:25:22 - [MESSAGE][INFO] - User set preference: ['prefs', '{credentials_enable_service=false, profile.password_manager_enabled=false, profile.password_manager_leak_detection=false}']
+
+22-12-2025T21:25:22 - [MESSAGE][INFO] - Action delay is set to 0 milliseconds
+
+22-12-2025T21:25:49 - [MESSAGE][PASSED] - Browser is opened with url: 'saucedemo.com'
+
+22-12-2025T21:25:49 - [TEST_STEP][PASSED] - setText(findTestObject("saucedemo/login/field_username_password", ["field":"username"]), user): Text 'standard_user' is set on object 'Object Repository/saucedemo/login/field_username_password'
+
+22-12-2025T21:25:51 - [MESSAGE][PASSED] - Text 'standard_user' is set on object 'Object Repository/saucedemo/login/field_username_password'
+
+22-12-2025T21:25:51 - [TEST_STEP][PASSED] - setText(findTestObject("saucedemo/login/field_username_password", ["field":"password"]), pass): Text '' is set on object 'Object Repository/saucedemo/login/field_username_password'
+
+22-12-2025T21:25:52 - [MESSAGE][PASSED] - Text '' is set on object 'Object Repository/saucedemo/login/field_username_password'
+
+22-12-2025T21:25:52 - [TEST_STEP][PASSED] - click(findTestObject("saucedemo/login/button_login")): Object: 'Object Repository/saucedemo/login/button_login' is clicked on
+
+22-12-2025T21:25:52 - [MESSAGE][PASSED] - Object: 'Object Repository/saucedemo/login/button_login' is clicked on
+
+22-12-2025T21:25:52 - [TEST_STEP][PASSED] - if (error_message != ""): Actual text 'Epic sadface: Password is required' and expected text 'Epic sadface: Password is required' are matched 
+
+22-12-2025T21:25:52 - [TEST_STEP][PASSED] - getErrorText = getText(findTestObject("Object Repository/saucedemo/login/label_error_message")): Text of object 'Object Repository/saucedemo/login/label_error_message' is: 'Epic sadface: Password is required'
+
+22-12-2025T21:25:52 - [MESSAGE][PASSED] - Text of object 'Object Repository/saucedemo/login/label_error_message' is: 'Epic sadface: Password is required'
+
+22-12-2025T21:25:52 - [TEST_STEP][PASSED] - verifyMatch(getErrorText, error_message, false): Actual text 'Epic sadface: Password is required' and expected text 'Epic sadface: Password is required' are matched 
+
+22-12-2025T21:25:52 - [MESSAGE][PASSED] - Actual text 'Epic sadface: Password is required' and expected text 'Epic sadface: Password is required' are matched 
+
+22-12-2025T21:25:52 - [MESSAGE][PASSED] - Call Test Case 'Test Cases/page/login_page' successfully]]></system-out>
+         <system-err><![CDATA[]]></system-err>
+      </testcase>
+      <system-out><![CDATA[22-12-2025T21:25:09 - [TEST_SUITE][PASSED] - login_all_scenarios: Test Cases/scenario/login/login_negative_empty_password]]></system-out>
+      <system-err><![CDATA[]]></system-err>
+   </testsuite>
+</testsuites>

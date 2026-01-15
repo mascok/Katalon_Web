@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>label_cart</name>
+   <tag></tag>
+   <elementGuidId>151bc56a-eda0-4faa-988d-3363d9f81e68</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//span[@class=&quot;shopping_cart_badge&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//span[@class=&quot;shopping_cart_badge&quot;]</value>
+      <webElementGuid>5e14b23b-9f3f-474d-accc-d4f5272465b3</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

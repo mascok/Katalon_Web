@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>field_username_password</name>
+   <tag></tag>
+   <elementGuidId>1ece93f2-a676-4351-8b26-9bdd543dfb0a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//label[contains(@for,&quot;${field}&quot;)]/following-sibling::input</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//label[contains(@for,&quot;${field}&quot;)]/following-sibling::input</value>
+      <webElementGuid>5b8c1307-ace6-4927-b7fc-e44d1d3cdc73</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

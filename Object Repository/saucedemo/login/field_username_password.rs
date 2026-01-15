@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>field_username_password</name>
+   <tag></tag>
+   <elementGuidId>0bb2cef8-bbbd-40c3-853a-2651ed6b8d34</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//input[@data-test=&quot;${field}&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//input[@data-test=&quot;${field}&quot;]</value>
+      <webElementGuid>7175a51d-fe52-4112-b019-cde234bb2c53</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>

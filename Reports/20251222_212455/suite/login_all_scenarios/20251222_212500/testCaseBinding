@@ -1,0 +1,3 @@
+{"testCaseName":"Test Cases/scenario/login/login_positive","testCaseId":"Test Cases/scenario/login/login_positive","iterationVariableName":""}
+{"testCaseName":"Test Cases/scenario/login/login_negative_empty_username","testCaseId":"Test Cases/scenario/login/login_negative_empty_username","iterationVariableName":""}
+{"testCaseName":"Test Cases/scenario/login/login_negative_empty_password","testCaseId":"Test Cases/scenario/login/login_negative_empty_password","iterationVariableName":""}

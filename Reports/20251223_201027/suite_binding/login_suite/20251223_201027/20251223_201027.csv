@@ -1,0 +1,38 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+login_suite,Chrome 143.0.0.0,,,23-12-2025 20:10:31,23-12-2025 20:12:46,2m - 15.457s,PASSED
+,,,,,,,
+Test Cases/scenario/data_binding/login_scenario,Chrome 143.0.0.0,,,23-12-2025 20:10:31,23-12-2025 20:10:37,6.165s,PASSED
+println(scenario),Chrome 143.0.0.0,,,23-12-2025 20:10:31,23-12-2025 20:10:31,0.004s,PASSED
+println(test_case_id),Chrome 143.0.0.0,,,23-12-2025 20:10:31,23-12-2025 20:10:31,0.002s,PASSED
+"callTestCase(findTestCase(""page/login_page""), [""user"":username, ""pass"":password, ""error_message"":error_message], STOP_ON_FAILURE)",Chrome 143.0.0.0,,,23-12-2025 20:10:31,23-12-2025 20:10:37,6.035s,PASSED
+println(scenario),Chrome 143.0.0.0,,,23-12-2025 20:10:37,23-12-2025 20:10:37,0.000s,PASSED
+,,,,,,,
+Test Cases/scenario/data_binding/login_scenario,Chrome 143.0.0.0,,,23-12-2025 20:10:37,23-12-2025 20:10:43,5.984s,PASSED
+println(scenario),Chrome 143.0.0.0,,,23-12-2025 20:10:37,23-12-2025 20:10:37,0.000s,PASSED
+println(test_case_id),Chrome 143.0.0.0,,,23-12-2025 20:10:37,23-12-2025 20:10:37,0.000s,PASSED
+"callTestCase(findTestCase(""page/login_page""), [""user"":username, ""pass"":password, ""error_message"":error_message], STOP_ON_FAILURE)",Chrome 143.0.0.0,,,23-12-2025 20:10:37,23-12-2025 20:10:43,5.976s,PASSED
+println(scenario),Chrome 143.0.0.0,,,23-12-2025 20:10:43,23-12-2025 20:10:43,0.001s,PASSED
+,,,,,,,
+Test Cases/scenario/data_binding/login_scenario,Chrome 143.0.0.0,,,23-12-2025 20:10:43,23-12-2025 20:10:49,5.905s,PASSED
+println(scenario),Chrome 143.0.0.0,,,23-12-2025 20:10:43,23-12-2025 20:10:43,0.000s,PASSED
+println(test_case_id),Chrome 143.0.0.0,,,23-12-2025 20:10:43,23-12-2025 20:10:43,0.000s,PASSED
+"callTestCase(findTestCase(""page/login_page""), [""user"":username, ""pass"":password, ""error_message"":error_message], STOP_ON_FAILURE)",Chrome 143.0.0.0,,,23-12-2025 20:10:43,23-12-2025 20:10:49,5.897s,PASSED
+println(scenario),Chrome 143.0.0.0,,,23-12-2025 20:10:49,23-12-2025 20:10:49,0.000s,PASSED
+,,,,,,,
+Test Cases/scenario/data_binding/login_scenario,Chrome 143.0.0.0,,,23-12-2025 20:10:49,23-12-2025 20:11:26,36.913s,PASSED
+println(scenario),Chrome 143.0.0.0,,,23-12-2025 20:10:49,23-12-2025 20:10:49,0.000s,PASSED
+println(test_case_id),Chrome 143.0.0.0,,,23-12-2025 20:10:49,23-12-2025 20:10:49,0.000s,PASSED
+"callTestCase(findTestCase(""page/login_page""), [""user"":username, ""pass"":password, ""error_message"":error_message], STOP_ON_FAILURE)",Chrome 143.0.0.0,,,23-12-2025 20:10:49,23-12-2025 20:11:26,36.902s,PASSED
+println(scenario),Chrome 143.0.0.0,,,23-12-2025 20:11:26,23-12-2025 20:11:26,0.001s,PASSED
+,,,,,,,
+Test Cases/scenario/data_binding/login_scenario,Chrome 143.0.0.0,,,23-12-2025 20:11:26,23-12-2025 20:12:02,36.435s,PASSED
+println(scenario),Chrome 143.0.0.0,,,23-12-2025 20:11:26,23-12-2025 20:11:26,0.000s,PASSED
+println(test_case_id),Chrome 143.0.0.0,,,23-12-2025 20:11:26,23-12-2025 20:11:26,0.000s,PASSED
+"callTestCase(findTestCase(""page/login_page""), [""user"":username, ""pass"":password, ""error_message"":error_message], STOP_ON_FAILURE)",Chrome 143.0.0.0,,,23-12-2025 20:11:26,23-12-2025 20:12:02,36.417s,PASSED
+println(scenario),Chrome 143.0.0.0,,,23-12-2025 20:12:02,23-12-2025 20:12:02,0.001s,PASSED
+,,,,,,,
+Test Cases/scenario/data_binding/login_scenario,Chrome 143.0.0.0,,,23-12-2025 20:12:02,23-12-2025 20:12:46,43.828s,PASSED
+println(scenario),Chrome 143.0.0.0,,,23-12-2025 20:12:02,23-12-2025 20:12:02,0.000s,PASSED
+println(test_case_id),Chrome 143.0.0.0,,,23-12-2025 20:12:02,23-12-2025 20:12:02,0.000s,PASSED
+"callTestCase(findTestCase(""page/login_page""), [""user"":username, ""pass"":password, ""error_message"":error_message], STOP_ON_FAILURE)",Chrome 143.0.0.0,,,23-12-2025 20:12:02,23-12-2025 20:12:46,43.806s,PASSED
+println(scenario),Chrome 143.0.0.0,,,23-12-2025 20:12:46,23-12-2025 20:12:46,0.000s,PASSED

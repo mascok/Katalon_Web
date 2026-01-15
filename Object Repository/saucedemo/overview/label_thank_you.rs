@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>label_thank_you</name>
+   <tag></tag>
+   <elementGuidId>d71bb9ad-f1f0-49a3-9502-d2f5f94cd89b</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>BASIC</key>
+         <value>//h2[@class=&quot;complete-header&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>BASIC</selectorMethod>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>false</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>//h2[@class=&quot;complete-header&quot;]</value>
+      <webElementGuid>0eaa712f-406a-4340-9780-c3facfa16f33</webElementGuid>
+   </webElementProperties>
+</WebElementEntity>
